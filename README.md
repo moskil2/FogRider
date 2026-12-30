@@ -12,7 +12,7 @@
 
 ## Download
 
-[Download the installer](https://spotrobotics.app/fogrider/FogRider_0.7.3_x64-setup.exe) (`FogRider_0.7.3_x64-setup.exe`), or grab it from [Releases](../../releases). Run it, follow the setup wizard, launch FogRider from the Start menu.
+[Download the installer](https://spotrobotics.app/fogrider/FogRider_0.7.4_x64-setup.exe) (`FogRider_0.7.4_x64-setup.exe`), or grab it from [Releases](../../releases). Run it, follow the setup wizard, launch FogRider from the Start menu.
 
 ## Screenshots
 
@@ -49,6 +49,14 @@ More screenshots on the [presentation page](https://spotrobotics.app/fogrider/).
 - **Calendar Heatmap** - a GitHub-style contribution calendar of your riding activity, showing current and longest streaks, active vs. inactive days, and your most active weekday and month.
 
 ## Changelog
+
+### V0.7.4 (2026-12-30)
+
+- Standard, Dark, Light and Cycling maps work again (CARTO, the map provider, now requires an API key)
+- Ride date shown for every track in the track list
+- New date filter in the track list: today, last week, month or year, or a custom range. It works independently of sorting and also hides the other tracks on the map
+- "Download PNG" in Year in Review now opens a "Save as" window
+- Tracks hidden with the eye button stay hidden after HeatMap, SpeedMap or ElevationMap is turned off
 
 ### V0.7.3 (2026-09-07)
 
