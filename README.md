@@ -12,7 +12,7 @@
 
 ## Download
 
-[Download the installer](https://spotrobotics.app/fogrider/FogRider_0.7.4_x64-setup.exe) (`FogRider_0.7.4_x64-setup.exe`), or grab it from [Releases](../../releases). Run it, follow the setup wizard, launch FogRider from the Start menu.
+[Download the installer](https://spotrobotics.app/fogrider/FogRider_0.7.7_x64-setup.exe) (`FogRider_0.7.7_x64-setup.exe`), or grab it from [Releases](../../releases). Run it, follow the setup wizard, launch FogRider from the Start menu.
 
 ## Screenshots
 
@@ -49,6 +49,28 @@ More screenshots on the [presentation page](https://spotrobotics.app/fogrider/).
 - **Calendar Heatmap** - a GitHub-style contribution calendar of your riding activity, showing current and longest streaks, active vs. inactive days, and your most active weekday and month.
 
 ## Changelog
+
+### V0.7.7 (2026-12-30)
+
+- Removing a track from the list is now instant, also with many tracks loaded; fog and statistics are refreshed once, right after the last removal
+- Adding tracks to an already loaded set is faster
+- Track list: the ride date is in the same line as the track name, so more tracks fit on the screen
+
+### V0.7.6 (2026-12-30)
+
+- My Track Type: when the map servers are busy, a track now stays "not analyzed" instead of being counted as Unknown. Running the analysis again downloads only the missing part
+- My Track Type: map data is downloaded in small areas and kept for 30 days, so later analyses of the same region are much faster
+- My Track Type: distances are now the real ridden distance
+- Year in Review: a map is shown behind the explored hexes, also in the saved PNG
+- Surface results no longer pass on to other tracks after "Clear All", and a colour change after removing a track always applies to the right one
+
+### V0.7.5 (2026-12-30)
+
+- Komoot import lists all your recorded activities, not only the latest 100
+- Komoot import is faster with many tracks and tells you how many could not be downloaded
+- "Import from Komoot" button on the start screen, next to "Select GPX files"
+- Smoother map zoom: smaller steps for the mouse wheel and the + / - buttons
+- Signing in to Komoot again after "Sign out" works without restarting the app
 
 ### V0.7.4 (2026-12-30)
 
